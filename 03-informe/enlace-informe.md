@@ -1,3 +1,4 @@
+[informe.docx](https://github.com/user-attachments/files/36565368/informe.docx)
 # Informe de situación del curso
 
 - **Enlace a Google Docs (cualquier persona con el enlace puede ver):**
