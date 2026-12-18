@@ -1,3 +1,4 @@
+[sintesis_preceptoria_ciberacoso (1).docx](https://github.com/user-attachments/files/36565102/sintesis_preceptoria_ciberacoso.1.docx)
 # Síntesis (NotebookLM)
 
 **Pregunta del caso:** ¿Qué estudiantes necesitan atención, qué acciones corresponden y cómo se lo comunicamos a las familias respetando la privacidad?
