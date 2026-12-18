@@ -1,5 +1,5 @@
 # Presentación para la reunión de familias (Gamma)
-
+https://gamma.app/docs/jzphhk9yij1wh3a?agent=2026-12-18T18-53-49-234Z_f4736692-60de-41a6-be90-19ece32afb32
 - **Enlace público de Gamma:**
 
 ## Estructura obligatoria (6 láminas)
